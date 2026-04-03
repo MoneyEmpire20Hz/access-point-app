@@ -1,0 +1,261 @@
+:root {
+    --primary: #FFB300; /* UPS Gold */
+    --accent: #E58E00;
+    --bg-dark: #121212;
+    --card-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --text-main: #FFFFFF;
+    --text-muted: #B3B3B3;
+    --success: #4CAF50;
+    --error: #F44336;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.logo-section h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.logo-section h1 span {
+    color: var(--primary);
+}
+
+.logo-section .subtitle {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+}
+
+.stats {
+    display: flex;
+    gap: 2rem;
+}
+
+.stat-item {
+    text-align: center;
+    background: var(--card-bg);
+    padding: 1rem 2rem;
+    border-radius: 12px;
+    border: 1px solid var(--glass-border);
+}
+
+.stat-item span {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.stat-item label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    letter-spacing: 1px;
+}
+
+.stat-item.highlight span {
+    color: var(--primary);
+}
+
+/* Controls */
+.controls {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    align-items: end;
+}
+
+.search-box label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--text-muted);
+}
+
+.search-box select {
+    width: 100%;
+    padding: 1rem;
+    background: var(--card-bg);
+    border: 1px solid var(--glass-border);
+    color: var(--text-main);
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: border-color 0.3s;
+}
+
+.search-box select option {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+}
+
+.search-box select:focus {
+    border-color: var(--primary);
+    outline: none;
+}
+
+.suggestion-alert {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    background: linear-gradient(135deg, rgba(255, 179, 0, 0.1), rgba(255, 179, 0, 0.05));
+    border: 1px solid var(--primary);
+    padding: 1.5rem;
+    border-radius: 12px;
+    animation: slideIn 0.5s ease-out;
+}
+
+.suggestion-alert.hidden {
+    display: none;
+}
+
+.suggestion-alert .icon {
+    font-size: 2rem;
+}
+
+.suggestion-alert .content p {
+    font-size: 0.85rem;
+    color: var(--primary);
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.suggestion-alert .content strong {
+    display: block;
+    font-size: 1.2rem;
+    margin-bottom: 2px;
+}
+
+.suggest-btn {
+    padding: 0.8rem 1.5rem;
+    background: var(--primary);
+    border: none;
+    color: var(--bg-dark);
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.suggest-btn:hover {
+    background: var(--text-main);
+    transform: scale(1.05);
+}
+
+/* Grid */
+.location-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.location-card {
+    background: var(--card-bg);
+    border: 1px solid var(--glass-border);
+    padding: 2rem;
+    border-radius: 16px;
+    position: relative;
+    transition: transform 0.3s, border-color 0.3s, background 0.3s;
+}
+
+.location-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255, 179, 0, 0.3);
+}
+
+.location-card.used {
+    opacity: 0.6;
+    filter: grayscale(0.8);
+    pointer-events: none;
+}
+
+.city-tag {
+    font-size: 0.75rem;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 4px 10px;
+    border-radius: 20px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    display: inline-block;
+}
+
+.location-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-main);
+}
+
+.location-card .address {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+}
+
+.select-btn {
+    width: 100%;
+    padding: 0.8rem;
+    background: transparent;
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.select-btn:hover {
+    background: var(--primary);
+    color: var(--bg-dark);
+}
+
+.select-btn.used {
+    background: var(--text-muted);
+    border-color: var(--text-muted);
+    color: var(--bg-dark);
+    cursor: not-allowed;
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(20px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+footer {
+    margin-top: 4rem;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    padding-bottom: 2rem;
+}

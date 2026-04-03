@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1,
+    "city": "ANACONDA",
+    "store": "CVS",
+    "full_address": "1300 E PARK AVE, ANACONDA, MT 59711",
+    "lat": 46.126409,
+    "lng": -112.935818,
+    "used": false
+  },
+  {
+    "id": 2,
+    "city": "BILLINGS",
+    "store": "CVS",
+    "full_address": "1311 GRAND AVE, BILLINGS, MT 59102",
+    "lat": 45.784111,
+    "lng": -108.548934,
+    "used": false
+  },
+  {
+    "id": 3,
+    "city": "BILLINGS",
+    "store": "CVS",
+    "full_address": "425 MAIN ST, BILLINGS, MT 59105",
+    "lat": 45.806308,
+    "lng": -108.475087,
+    "used": false
+  },
+  {
+    "id": 4,
+    "city": "BILLINGS",
+    "store": "Michaels",
+    "full_address": "2800 KING AVE W SUITE C, BILLINGS, MT 59102",
+    "lat": 45.755128,
+    "lng": -108.583736,
+    "used": false
+  },
+  {
+    "id": 5,
+    "city": "BOZEMAN",
+    "store": "Michaels",
+    "full_address": "2855 N 19TH AVE STE B, BOZEMAN, MT 59718",
+    "lat": 45.709389,
+    "lng": -111.06753,
+    "used": false
+  },
+  {
+    "id": 6,
+    "city": "BOZEMAN",
+    "store": "Staples",
+    "full_address": "2975 MAX AVE, BOZEMAN, MT 59718",
+    "lat": 45.709508,
+    "lng": -111.073643,
+    "used": false
+  },
+  {
+    "id": 7,
+    "city": "BUTTE",
+    "store": "Staples",
+    "full_address": "3636 HARRISON AVE SUITE 3, BUTTE, MT 59701",
+    "lat": 45.971881,
+    "lng": -112.509686,
+    "used": false
+  },
+  {
+    "id": 8,
+    "city": "GREAT FALLS",
+    "store": "Michaels",
+    "full_address": "1601 MARKET PLACE DR SUITE 25, GREAT FALLS, MT 59404",
+    "lat": 47.482603,
+    "lng": -111.341749,
+    "used": false
+  },
+  {
+    "id": 9,
+    "city": "GREAT FALLS",
+    "store": "Staples",
+    "full_address": "207 NORTHWEST BYP, GREAT FALLS, MT 59404",
+    "lat": 47.518193,
+    "lng": -111.318021,
+    "used": false
+  },
+  {
+    "id": 10,
+    "city": "HELENA",
+    "store": "CVS",
+    "full_address": "3095 N MONTANA AVE, HELENA, MT 59601",
+    "lat": 46.616177,
+    "lng": -112.020945,
+    "used": false
+  },
+  {
+    "id": 11,
+    "city": "HELENA",
+    "store": "CVS",
+    "full_address": "603 N MONTANA AVE, HELENA, MT 59601",
+    "lat": 46.589811,
+    "lng": -112.020345,
+    "used": false
+  },
+  {
+    "id": 12,
+    "city": "HELENA",
+    "store": "Staples",
+    "full_address": "2020 CROMWELL DIXON LN, HELENA, MT 59602",
+    "lat": 46.615604,
+    "lng": -112.009132,
+    "used": false
+  },
+  {
+    "id": 13,
+    "city": "KALISPELL",
+    "store": "Michaels",
+    "full_address": "145 TREELINE RD, KALISPELL, MT 59901",
+    "lat": 48.237521,
+    "lng": -114.334706,
+    "used": false
+  },
+  {
+    "id": 14,
+    "city": "KALISPELL",
+    "store": "Staples",
+    "full_address": "1290 US HIGHWAY 2 E, KALISPELL, MT 59901",
+    "lat": 48.211853,
+    "lng": -114.284385,
+    "used": false
+  },
+  {
+    "id": 15,
+    "city": "LAUREL",
+    "store": "CVS",
+    "full_address": "307 SE 4TH ST, LAUREL, MT 59044",
+    "lat": 45.665325,
+    "lng": -108.768624,
+    "used": false
+  },
+  {
+    "id": 16,
+    "city": "MISSOULA",
+    "store": "Michaels",
+    "full_address": "2850 N RESERVE ST, MISSOULA, MT 59808",
+    "lat": 46.891343,
+    "lng": -114.036763,
+    "used": false
+  },
+  {
+    "id": 17,
+    "city": "MISSOULA",
+    "store": "CVS",
+    "full_address": "1902 BROOKS ST, MISSOULA, MT 59801",
+    "lat": 46.85287,
+    "lng": -114.0117,
+    "used": false
+  },
+  {
+    "id": 18,
+    "city": "MISSOULA",
+    "store": "Staples",
+    "full_address": "2230 N RESERVE ST STE 300, MISSOULA, MT 59808",
+    "lat": 46.885483,
+    "lng": -114.036592,
+    "used": false
+  }
+]

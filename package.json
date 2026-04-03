@@ -1,0 +1,38 @@
+{
+  "name": "access-point-manager",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder -w"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "productName": "Access Point Manager",
+  "build": {
+    "appId": "com.accesspoint.manager",
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "MoneyEmpire20Hz",
+        "repo": "access-point-app"
+      }
+    ]
+  },
+  "devDependencies": {
+    "electron": "^41.1.1",
+    "electron-builder": "^26.8.1"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.3"
+  },
+  "repository": "https://github.com/MoneyEmpire20Hz/access-point-app"
+}
